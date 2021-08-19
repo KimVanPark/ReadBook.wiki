@@ -6,3 +6,4 @@
 * [5주차 (21.07.29)](https://github.com/KimVanPark/ReadBook/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
 * [6주차 (21.08.03)](https://github.com/KimVanPark/ReadBook/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
 * [7주차 (21.08.10)](https://github.com/KimVanPark/ReadBook/wiki/7%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
+* [8주차 (21.08.19)](https://github.com/KimVanPark/ReadBook/wiki/8%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
