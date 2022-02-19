@@ -1,3 +1,6 @@
+## 스프링 부트 개념과 활용
+* [1주차](https://github.com/KimVanPark/ReadBook/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94.)
+
 ## Kafka Streams In Action
 * [1주차 (21.06.22)](https://github.com/KimVanPark/ReadBook/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
 * [2주차 (21.06.29)](https://github.com/KimVanPark/ReadBook/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
@@ -10,6 +13,3 @@
 * [9주차 (21.09.02)](https://github.com/KimVanPark/ReadBook/wiki/9%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
 * [10주차 (21.09.07)](https://github.com/KimVanPark/ReadBook/wiki/10%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
 * [11주차 (21.09.19)](https://github.com/KimVanPark/ReadBook/wiki/11%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
-
-## 스프링 부트 개념과 활용
-* [1주차](https://github.com/KimVanPark/ReadBook/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94.)
